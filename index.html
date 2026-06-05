@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learnow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#" aria-label="Learnow home">Lear<span>now</span></a>
+    <nav class="auth-actions" aria-label="Account actions">
+      <a class="btn btn-outline" href="#">Register</a>
+      <a class="btn btn-solid" href="#">Login</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <h1>Learning is the key<br>to Success</h1>
+        <form class="search-box" action="#">
+          <label class="sr-only" for="course-search">Search courses</label>
+          <input id="course-search" type="search" placeholder="SEARCH">
+        </form>
+      </div>
+    </section>
+
+    <section class="course-section container" aria-labelledby="programming-title">
+      <h2 id="programming-title">Programming</h2>
+      <div class="course-grid">
+        <article class="course-card">
+          <div class="course-image">
+              <img src="html.png">
+          </div>
+          <div class="course-details">
+            <h3>HTML &amp; CSS</h3>
+            <p>By John Doe</p>
+          </div>
+        </article>
+
+        <article class="course-card">
+          <div class="course-image">
+              <img src="js.png">
+          </div>
+          <div class="course-details">
+            <h3>Javascript Crash Course</h3>
+            <p>By Jane Doe</p>
+          </div>
+        </article>
+
+        <article class="course-card">
+          <div class="course-image">
+              <img src="node.png">
+          </div>
+          <div class="course-details">
+            <h3>Beginners guide to NodeJS</h3>
+            <p>By John Roe</p>
+          </div>
+        </article>
+      </div>
+      <a class="see-more" href="#">See More...</a>
+    </section>
+
+    <section class="course-section container" aria-labelledby="business-title">
+      <h2 id="business-title">Business</h2>
+      <div class="course-grid">
+        <article class="course-card">
+          <div class="course-image">
+              <img src="365.png">
+          </div>
+          <div class="course-details">
+            <h3>Business Intelligence</h3>
+            <p>By Bill Gates</p>
+          </div>
+        </article>
+
+        <article class="course-card">
+          <div class="course-image">
+              <img src="BI.png">
+          </div>
+          <div class="course-details">
+            <h3>Microsoft Power BI</h3>
+            <p>By Bill Gates</p>
+          </div>
+        </article>
+
+        <article class="course-card">
+          <div class="course-image">
+              <img src="Agile.png">
+          </div>
+          <div class="course-details">
+            <h3>Agile Crash Course</h3>
+            <p>By Founder of Agile</p>
+          </div>
+
+        </article>
+      </div>
+      <a class="see-more" href="#">See More...</a>
+    </section>
+      <br> <br><br>
+  </main>
+</body>
+</html>
